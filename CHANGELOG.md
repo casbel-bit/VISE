@@ -10,7 +10,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- **Toggles ON by default (`plugins/vise-menu/`):** Secondary (`F7`, `X` / `Square`) on a toggle row makes it ON by default, or removes that again. A toggle that is ON by default is switched on once per game launch. A dot next to the switch marks these toggles, and the description box explains the key. Up to 64 of them are stored under `"startup_toggles"` in `vise-menu-settings.json` and can be removed in Settings. Toggles on the Settings pages, one-time vehicle commands, and toggles that take over the controls (Noclip, Freecam, Pause Game) cannot be ON by default. Rows with a secondary action of their own keep it.
 - **Package capabilities in `vise-bundle.json` (`scripts/package-runner-bundle.ps1`, #626):** the Windows bundle lists `byte_ranges`, `addon_by_key` and `needs` in `features`, so a tool can check what vise-vfs reads from a package instead of comparing versions.
+
+### Fixed
+
+- **Quick hotkey on `F7` (`plugins/vise-menu/`):** it no longer fires while the menu is open, where `F7` is the secondary action.
 
 ## [1.2.1] - 2026-12-29
 

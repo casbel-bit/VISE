@@ -109,6 +109,7 @@ Remove existing `UI.mods_key` assignments from scripts that should use the share
 | **Activate / Enter Submenu** | `Enter` / `Numpad 5` | `A` / `Cross` |
 | **Back / Close Menu** | `Backspace` / `Numpad 0` | `B` / `Circle` |
 | **Favorite / Secondary Action** | `F7` (or `Left` / `Right` on vehicles) | `X` / `Square` |
+| **Default ON / OFF (toggle ON at every start)** | `F7` on a toggle row | `X` / `Square` |
 | **Quick Waypoint Teleport** | `F6` | *(via Teleport Menu)* |
 | **Noclip / Freecam Flight** | `W A S D` / `Space` / `Ctrl` / `Shift` / `Alt` | — |
 | **Freecam Look / Roll / Level** | `I J K L` / `Q E` / `R` | — |
